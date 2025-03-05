@@ -20,6 +20,10 @@ Cada squad terá sua branch e devem trabalhar em sincronia, utilizando conventio
 - Manutenção do esquema do banco de dados.
 - Definição de tabelas, índices, chaves primárias e estrangeiras.
 
+### Config (config):
+- Configurações da aplicação (conexão com o banco, variáveis de ambiente, etc.).
+- Manutenção de arquivos de configuração, como Config.java.
+
 ### Configurações de Ambiente e Build:
 - Manutenção de arquivos como .idea, gradle/wrapper, build.gradle, gradlew, gradlew.bat, settings.gradle, .gitignore.
 - Garantir que o ambiente de desenvolvimento e build esteja configurado corretamente.
@@ -32,6 +36,7 @@ Cada squad terá sua branch e devem trabalhar em sincronia, utilizando conventio
 - `src/main/java/br/com/emprestai/model/`
 - `src/main/java/br/com/emprestai/repository/`
 - `src/main/java/br/com/emprestai/server/`
+- `src/main/java/br/com/emprestai/config/`
 - `emprestai_db.sql`
 - `README.md`
 
@@ -48,10 +53,6 @@ Cada squad terá sua branch e devem trabalhar em sincronia, utilizando conventio
 - Criação das APIs e endpoints para comunicação com o frontend ou outros sistemas.
 - Garantir que os endpoints estejam alinhados com as necessidades do negócio e sejam bem documentados.
 
-### Config (config):
-- Configurações da aplicação (conexão com o banco, variáveis de ambiente, etc.).
-- Manutenção de arquivos de configuração, como Config.java.
-
 ### External (external):
 - Adaptação de serviços externos, como o AnalisadorRiscoAdapter.
 - Integração com APIs de terceiros (por exemplo, serviços de análise de crédito).
@@ -63,6 +64,5 @@ Cada squad terá sua branch e devem trabalhar em sincronia, utilizando conventio
 ## Arquivos Principais:
 - `src/main/java/br/com/emprestai/service/`
 - `src/main/java/br/com/emprestai/controller/`
-- `src/main/java/br/com/emprestai/config/`
 - `src/main/java/br/com/emprestai/external/`
 - `README.md`
