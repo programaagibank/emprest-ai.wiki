@@ -66,3 +66,6 @@ Cada squad terá sua branch e devem trabalhar em sincronia, utilizando conventio
 - `src/main/java/br/com/emprestai/controller/`
 - `src/main/java/br/com/emprestai/external/`
 - `README.md`
+
+## Considerações finais:
+A divisão em Squads 1 e 2 visa otimizar o foco e a especialização, mas a colaboração e o aprendizado mútuo serão incentivados. As equipes compartilharão conhecimentos, experiências e desafios, promovendo um ambiente de crescimento e desenvolvimento contínuo.
