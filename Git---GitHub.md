@@ -2,14 +2,10 @@
 
 ## 1. Configuração Inicial (Uma vez por membro da equipe):
 
-### Instalação e Configuração do Git:
-- Instale o Git e configure seu nome de usuário e e-mail.
-
-### Conta GitHub:
-- Crie uma conta no GitHub.
-
-### Clonagem do Repositório:
-- Clone o repositório principal para sua máquina local.
+Dentro da pasta, clique na barra de endereço ou navegação de pastas e digite cmd e dê o comando abaixo:
+```sh
+git clone https://github.com/programaagibank/emprest-ai.git
+```
 
 ## 2. Fluxo de Trabalho Diário:
 
