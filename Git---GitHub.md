@@ -11,10 +11,15 @@ git clone https://github.com/programaagibank/emprest-ai.git
 
 ### Atualização da Branch Principal e das Branches de Equipe:
 Mantenha as branches das equipes (`squad1/develop1`, `squad2/develop2`) e a `main` atualizadas:
+Para equipe 1:
 ```sh
 git checkout main
 git pull origin main
 git checkout squad1 (ou develop1)
+```
+
+Para equipe 2:
+```sh
 git pull origin squad1
 git checkout squad2 (ou develop2)
 git pull origin squad2
@@ -38,14 +43,19 @@ git commit -m "docs:memo: Atualiza documentação da API"
 
 ### Envio das Alterações para o GitHub:
 Envie as alterações para o repositório remoto:
+Para equipe 1:
 ```sh
 git push origin squad1 (ou develop1)
+```
+Para equipe 2:
+```sh
 git push origin squad2 (ou develop2)
 ```
 
 ### Criação do Pull Request (PR):
 Crie um PR no GitHub:
 - Para a Squad 1: de `squad1` (ou `develop1`) para `main`.
+
 - Para a Squad 2: de `squad2` (ou `develop2`) para `main`.
 
 ### Revisão do PR:
@@ -60,10 +70,14 @@ Crie um PR no GitHub:
 
 ### Atualização das Branches das Equipes com a Main:
 Atualize as branches das equipes com as alterações da `main`:
+Para equipe 1:
 ```sh
 git checkout squad1 (ou develop1)
 git merge main
 git push origin squad1
+```
+```sh
+Para equipe 2:
 git checkout squad2 (ou develop2)
 git merge main
 git push origin squad2
