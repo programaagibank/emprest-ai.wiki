@@ -1,6 +1,6 @@
 # Bem-vindo à wiki do Emprest.AI!
 
-Explore a nossa documentação e conheça mais sobre o projeto Emprest.AI. Utilize os links abaixo para navegar entre as páginas principais da nossa wiki.
+Explore o projeto Emprest.AI. Utilize os links abaixo para navegar entre as páginas principais da nossa wiki.
 
 ## 📄 Páginas Principais
 
@@ -9,5 +9,3 @@ Explore a nossa documentação e conheça mais sobre o projeto Emprest.AI. Utili
 - 👥 [Equipes e Divisão de Responsabilidades](https://github.com/programaagibank/emprest-ai/wiki/Equipes-e-Divisão-de-Responsabilidades)
 
 ---
-
-Aproveite a navegação e sinta-se à vontade para contribuir com a nossa documentação!
