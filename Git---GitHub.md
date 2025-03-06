@@ -17,7 +17,7 @@ Para equipe 1:
 git checkout main
 git pull origin main
 git checkout core-infra
-git pull origin business-api
+git pull origin core-infra
 git merge main
 ```
 
@@ -59,9 +59,9 @@ git push origin business-api
 
 ### Criação do Pull Request (PR):
 Crie um PR no GitHub no final do dia:
-- Para a Squad 1: de `squad1` (ou `develop1`) para `main`.
+- Para a Squad 1: de core-infra para `main`.
 
-- Para a Squad 2: de `squad2` (ou `develop2`) para `main`.
+- Para a Squad 2: de business-api para `main`.
 
 ### Revisão do PR:
 - Outros membros da equipe revisam o PR e fornecem feedback.
