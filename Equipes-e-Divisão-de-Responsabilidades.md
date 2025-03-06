@@ -43,7 +43,7 @@
 ### Service (service):
 - Desenvolvimento das regras de negócio e lógicas de processamento (CalculadoraService, ElegibilidadeService, etc.).
 - Implementação dos cálculos financeiros (taxas, parcelas, margens consignáveis, etc.).
-- Orquestração das chamadas entre os controllers e os repositories.
+- Orquestração das chamadas entre os controllers e os daos.
 
 ### Controller (controller):
 - Criação das APIs e endpoints para comunicação com o frontend ou outros sistemas.
