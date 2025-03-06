@@ -32,8 +32,7 @@
 
 ## Arquivos Principais:
 - `src/main/java/br/com/emprestai/model/`
-- `src/main/java/br/com/emprestai/repository/`
-- `src/main/java/br/com/emprestai/config/`
+- `src/main/java/br/com/emprestai/dao/`
 - `emprestai_db.sql`
 - `README.md`
 
