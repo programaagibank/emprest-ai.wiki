@@ -10,20 +10,23 @@ git clone https://github.com/programaagibank/emprest-ai.git
 ## 2. Fluxo de Trabalho Diário:
 
 ### Atualização da Branch Principal e das Branches de Equipe:
-Mantenha as branches das equipes (`squad1/develop1`, `squad2/develop2`) e a `main` atualizadas:
+Mantenha as branches das equipes `main` atualizadas:
+
 Para equipe 1:
 ```sh
 git checkout main
 git pull origin main
-git checkout squad1 (ou develop1)
+git checkout core-infra
+git pull origin business-api
 git merge main
 ```
 
 Para equipe 2:
 ```sh
-git pull origin squad1
-git checkout squad2 (ou develop2)
-git pull origin squad2
+git checkout main
+git pull origin main
+git checkout business-api
+git pull origin business-api
 git merge main
 ```
 
@@ -47,11 +50,11 @@ git commit -m "docs:memo: Atualiza documentação da API"
 Envie as alterações para o repositório remoto:
 Para equipe 1:
 ```sh
-git push origin squad1 (ou develop1)
+git push origin core-infra
 ```
 Para equipe 2:
 ```sh
-git push origin squad2 (ou develop2)
+git push origin business-api
 ```
 
 ### Criação do Pull Request (PR):
