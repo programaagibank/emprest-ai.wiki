@@ -55,7 +55,7 @@ git push origin squad2 (ou develop2)
 ```
 
 ### Criação do Pull Request (PR):
-Crie um PR no GitHub:
+Crie um PR no GitHub no final do dia:
 - Para a Squad 1: de `squad1` (ou `develop1`) para `main`.
 
 - Para a Squad 2: de `squad2` (ou `develop2`) para `main`.
