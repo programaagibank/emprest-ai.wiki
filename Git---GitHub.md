@@ -16,6 +16,7 @@ Para equipe 1:
 git checkout main
 git pull origin main
 git checkout squad1 (ou develop1)
+git merge main
 ```
 
 Para equipe 2:
@@ -23,6 +24,7 @@ Para equipe 2:
 git pull origin squad1
 git checkout squad2 (ou develop2)
 git pull origin squad2
+git merge main
 ```
 
 ### Desenvolvimento:
@@ -67,21 +69,6 @@ Crie um PR no GitHub:
 
 ### Sincronização:
 - Após o merge do PR, cada membro da equipe deve puxar as atualizações da branch `main` para seu repositório local.
-
-### Atualização das Branches das Equipes com a Main:
-Atualize as branches das equipes com as alterações da `main`:
-Para equipe 1:
-```sh
-git checkout squad1 (ou develop1)
-git merge main
-git push origin squad1
-```
-```sh
-Para equipe 2:
-git checkout squad2 (ou develop2)
-git merge main
-git push origin squad2
-```
 
 ## 3. Integração entre as Squads:
 
