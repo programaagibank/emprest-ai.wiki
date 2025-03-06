@@ -6,7 +6,7 @@
 - Definição e manutenção das entidades de negócio (Cliente, Emprestimo, Parcela, etc.).
 - Garantir que as entidades estejam alinhadas com as regras de negócio e o esquema do banco de dados.
 
-### Repository (repository):
+### DAO (DAO):
 - Implementação das operações de acesso aos dados (CRUD, queries específicas).
 - Integração com o banco de dados para persistência e recuperação de informações.
 
