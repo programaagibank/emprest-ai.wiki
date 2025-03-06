@@ -17,7 +17,6 @@ Para equipe 1:
 git checkout main
 git pull origin main
 git checkout core-infra
-git pull origin core-infra
 git merge main
 ```
 
@@ -26,8 +25,7 @@ Para equipe 2:
 git checkout main
 git pull origin main
 git checkout business-api
-git pull origin business-api
-git merge main
+git merge main 
 ```
 
 ### Desenvolvimento:
