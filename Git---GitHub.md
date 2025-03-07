@@ -89,7 +89,7 @@ git checkout main
 git pull origin main
 git checkout core-infra
 git pull origin core-infra  # Puxa alterações já existentes na branch remota
-git merge main --no-ff     # Sincroniza com a main
+git merge main     # Sincroniza com a main
 ```
 
 Para Equipe 2 (business-api):
@@ -99,7 +99,7 @@ git checkout main
 git pull origin main
 git checkout business-api
 git pull origin business-api  # Puxa alterações já existentes na branch remota
-git merge main --no-ff        # Sincroniza com a main
+git merge main        # Sincroniza com a main
 ```
 
 **Nota:** O `git pull origin <branch>` é essencial aqui para garantir que você tenha as últimas alterações enviadas por outros membros da equipe antes de começar a trabalhar.
@@ -164,7 +164,7 @@ Para Equipe 2:
 git push origin business-api
 ```
 
-**Nota:** Se o push for rejeitado (non-fast-forward), faça um `git pull origin <branch>` primeiro, resolva conflitos se necessário, e tente novamente.
+**Nota:** Se o push for rejeitado, faça um `git pull origin <branch>` primeiro, resolva conflitos se necessário, e tente novamente.
 
 ### 2.5. Criação e Revisão de Pull Requests (PRs)
 
